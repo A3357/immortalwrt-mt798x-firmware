@@ -23,6 +23,3 @@ install_packages() {
     cp -r "$pkg" "package/$name"
   done
 }
-
-install_packages "$GITHUB_WORKSPACE/common/packages"
-install_packages "$GITHUB_WORKSPACE/$TARGET_DIR/packages"
