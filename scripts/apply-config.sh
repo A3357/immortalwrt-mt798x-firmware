@@ -20,13 +20,3 @@ else
   echo "ERROR: $TARGET_DIR/config does not exist" >&2
   exit 1
 fi
-
-run_hook() {
-  local hook="$1"
-  [ -f "$hook" ] || return 0
-  echo "Running customize hook: ${hook#"$GITHUB_WORKSPACE"/}"
-  bash "$hook"
-}
-
-run_hook "$GITHUB_WORKSPACE/common/customize.sh"
-run_hook "$TARGET_PATH/customize.sh"
