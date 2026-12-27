@@ -6,6 +6,7 @@
 
 - [MediaTek HNAT](https://github.com/chasey-dev/immortalwrt-mt798x-rebase/tree/25.12/package/mtk/applications/hnat-detect) —— 硬件加速
 - [turboacc-mtk](https://github.com/chasey-dev/immortalwrt-mt798x-rebase/tree/25.12/package/mtk/applications/luci-app-turboacc-mtk) —— 加速面板，含 BBR、FullCone NAT
+- 仅加入Ksmbd文件共享
 
 ## 后台
 
