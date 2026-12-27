@@ -24,10 +24,7 @@
 | :--- | :--- |
 | 加减软件包、内核选项 | `rax3000m/config` |
 | 换上游源码或分支 | `rax3000m/target.env` |
-| 加 feed | `common/feeds.extra`（通用）或 `rax3000m/feeds.extra`（设备专属） |
-| 加预编译包 | `common/packages/<名字>/Makefile` |
-| 拉单包仓库 | `common/apps.env` |
-| 改默认值、跑自定义命令 | `common/customize.sh` 或 `rax3000m/customize.sh`（工作目录是 `openwrt/`） |
+| 改默认值、跑自定义命令 | `rax3000m/customize.sh`（工作目录是 `openwrt/`） |
 | 固定某个依赖的版本 | `feeds.extra` 写 `^<tag>`，`apps.env` 写 `@<tag>` |
 | 加设备 | 新建一个与 `rax3000m/` 并列的目录，放 `target.env` + `config` |
 
