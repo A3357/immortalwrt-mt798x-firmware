@@ -66,9 +66,6 @@ jobs:
       - name: Install feeds
         run: bash scripts/install-feeds.sh
 
-      - name: Install local packages
-        run: bash scripts/install-local-packages.sh
-
       - name: Resolve local package versions
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
