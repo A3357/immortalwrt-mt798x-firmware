@@ -33,7 +33,6 @@
 ## 目录
 
 ```
-common/            通用：feeds、apps、预编译包、自定义钩子
 rax3000m/          本设备：target.env、config
 scripts/           构建步骤，一个脚本一件事，可单独本地运行
 .github/workflows/ build.yml（编译发布）、check-upstream.yml（每周判定）
