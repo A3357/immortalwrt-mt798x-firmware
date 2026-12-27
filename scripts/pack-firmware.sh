@@ -29,8 +29,6 @@ collect_versions() {
     echo "| 组件 | 版本 |"
     echo "| --- | --- |"
     echo "| 内核 | ${linux_ver:-unknown} |"
-    echo "| oxidns | ${oxidns_ver:-unknown} |"
-    echo "| nikki-rs | ${nikki_ver:-unknown} |"
   } > "$GITHUB_WORKSPACE/component-versions.md"
 }
 
