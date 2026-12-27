@@ -17,8 +17,6 @@
 - **手动**：Actions → `Build firmware` → Run workflow，`target` 填目录名（默认 `rax3000m`）
 - **自动**：`Check Upstream` 每周五 18:00 检查，只有上游固件有新提交、或依赖包发了新版本时才构建
 
-固件在 Releases 下载，tag 形如 `2026.12.13-1200-rax3000m`。
-
 ## 怎么改
 
 | 想改什么 | 动这里 |
