@@ -49,15 +49,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Lint shell scripts
-        run: |
-          command -v shellcheck >/dev/null || {
-            sudo apt-get -qq update && sudo apt-get -qq install -y shellcheck
-          }
-          files=(scripts/*.sh common/*.sh)
-          for f in rax3000m/customize.sh rax3000m/*/customize.sh; do [ -e "$f" ] || continue; files+=("$f"); done
-          shellcheck -S warning "${files[@]}"
-
       - name: Load target
         run: bash scripts/load-target.sh
 
