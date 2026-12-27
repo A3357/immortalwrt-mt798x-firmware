@@ -50,8 +50,6 @@ scripts/           构建步骤，一个脚本一件事，可单独本地运行
 - [chasey-dev/immortalwrt-mt798x-rebase](https://github.com/chasey-dev/immortalwrt-mt798x-rebase)：固件源码（ImmortalWrt 25.12）
 - [P3TERX/Actions-OpenWrt](https://github.com/P3TERX/Actions-OpenWrt)：原始工作流骨架
 - [shawnpxtl/Actions-CMCC-RAX3000M](https://github.com/shawnpxtl/Actions-CMCC-RAX3000M)：本仓库的前身，RAX3000M 适配与配置
-- [svenshi/oxidns](https://github.com/svenshi/oxidns) / [svenshi/luci-app-oxidns](https://github.com/svenshi/luci-app-oxidns)：oxidns 与它的 LuCI 面板
-- [CHKayanami/OpenWrt-nikki-rs](https://github.com/CHKayanami/OpenWrt-nikki-rs)：nikki-rs 代理内核
 - 以及所有 OpenWRT / ImmortalWrt 相关贡献者
 
 ## License
