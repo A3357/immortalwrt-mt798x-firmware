@@ -4,9 +4,6 @@
 
 ## 特性
 
-- [oxidns](https://github.com/svenshi/oxidns) / [luci-app-oxidns](https://github.com/svenshi/luci-app-oxidns) —— Rust DNS 引擎 + WebUI
-- [nikki-rs](https://github.com/CHKayanami/OpenWrt-nikki-rs) —— Rust 代理内核（clash-rs），自带 WebUI
-- [ddns-scripts](https://openwrt.org/docs/guide-user/services/ddns/client) —— DDNS
 - [MediaTek HNAT](https://github.com/chasey-dev/immortalwrt-mt798x-rebase/tree/25.12/package/mtk/applications/hnat-detect) —— 硬件加速
 - [turboacc-mtk](https://github.com/chasey-dev/immortalwrt-mt798x-rebase/tree/25.12/package/mtk/applications/luci-app-turboacc-mtk) —— 加速面板，含 BBR、FullCone NAT
 
